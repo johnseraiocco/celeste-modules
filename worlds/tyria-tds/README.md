@@ -16,4 +16,11 @@ partie, saison 1 vierge.
 
 Pour le bestiaire SRD (monstres/sorts) référencé, installer aussi le module **srd-5e**.
 
+## Version 1.3.0
+
+- **Nouvelle carte de Tyria** : la carte peinte, sans noms écrits, aux mêmes endroits — domaines, provinces, holdings et points de
+  lore restent à leur place.
+- **Les noms du lore et du panthéon propres à Tyria** partout (lieux, domaines, lignées, personnages, quêtes).
+- La campagne installée s'appelle « Tyria — Les Terres de Sang ».
+
 Format : export campagne Celeste **1.2** (.zip). Intégrité : `sha256` dans `registry.json`.
