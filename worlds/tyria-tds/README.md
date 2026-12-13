@@ -16,6 +16,12 @@ partie, saison 1 vierge.
 
 Pour le bestiaire SRD (monstres/sorts) référencé, installer aussi le module **srd-5e**.
 
+## Version 1.4.0
+
+- **Un portrait pour chacun des 33 personnages**, en jeton rond prêt à poser sur la carte.
+- **Une image pour les 24 fiches de PNJ** du World Builder.
+- Réinstaller le monde crée une nouvelle campagne : une partie déjà commencée n'est pas modifiée.
+
 ## Version 1.3.0
 
 - **Nouvelle carte de Tyria** : la carte peinte, sans noms écrits, aux mêmes endroits — domaines, provinces, holdings et points de
