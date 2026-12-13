@@ -4,9 +4,9 @@
     {
       "id": "srd-5e",
       "name": "SRD 5.1 — Core Content",
-      "description": "Le contenu officiel SRD 5.1 de D&D 5e : monstres, sorts, objets, classes, races et backgrounds. Source : 5etools.",
-      "version": "1.2.0",
-      "author": "Wizards of the Coast (SRD 5.1, CC-BY-4.0)",
+      "description": "Monstres, sorts, objets, classes, races et historiques pour la 5e édition, avec les 332 portraits de monstres de Celeste. This work includes material taken from the System Reference Document 5.1 (“SRD 5.1”) by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.",
+      "version": "1.3.0",
+      "author": "Celeste VD",
       "tags": [
         "srd",
         "official",
@@ -14,15 +14,15 @@
         "dnd5e"
       ],
       "type": "bestiary",
-      "size": "42.7 MB",
+      "size": "22.3 MB",
       "entryCount": {
         "monsters": 332,
         "spells": 377,
-        "items": 733,
+        "items": 734,
         "classes": 12,
         "races": 9,
         "backgrounds": 15,
-        "monsterPortraits": 212
+        "monsterPortraits": 332
       },
       "path": "modules/srd-5e/module.json"
     },
