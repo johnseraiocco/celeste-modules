@@ -2,7 +2,7 @@
 
 Monde complet TDS prêt à importer dans Celeste Virtual Dungeon : **12 domaines, 66 provinces,
 124 holdings**, carte stratégique (positions + adjacences + image), **11 lignées de sang,
-101 armées**, 159 entrées de lore avec **111 points sur la carte**, relations diplomatiques et **les 7 quêtes Terres de Sang**
+101 armées**, 158 entrées de lore avec **110 points sur la carte**, relations diplomatiques et **les 7 quêtes Terres de Sang**
 (La Chute de Xalthar, La Couronne Vacante, La Marchande de Sel, L'Éclat de Miroir, Le Graal
 de Lumen Vet, Pacte de Marée-d'Or, Phylactère d'Azurath).
 
@@ -15,6 +15,14 @@ partie, saison 1 vierge.
 - **Manuel** : télécharger `tyria-tds-template.zip` → dans Celeste, **« Importer une campagne »**.
 
 Pour le bestiaire SRD (monstres/sorts) référencé, installer aussi le module **srd-5e**.
+
+## Version 1.5.0
+
+- **Une image pour chacun des 123 lieux** du World Builder.
+- Des fiches de lieux corrigées ou réécrites (Pont de l'Aube, Bridgeroe, Croc Noir, Aeloriaths, Place des Serments…), deux doublons retirés, Balmorum à sa
+  vraie place sur la carte.
+- Une nouvelle fiche de PNJ, réservée au MJ.
+- Réinstaller le monde crée une nouvelle campagne : une partie déjà commencée n'est pas modifiée.
 
 ## Version 1.4.0
 

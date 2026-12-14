@@ -29,8 +29,8 @@
     {
       "id": "tyria-tds",
       "name": "Tyria — Les Terres de Sang",
-      "description": "Monde complet Terres de Sang : 12 domaines, 66 provinces, 124 holdings, carte stratégique (positions + adjacences + image + 111 points de lore), lignées, armées, diplomatie, les portraits des 33 personnages et les 7 quêtes TdS (Chute de Xalthar, Couronne Vacante…). Template prêt à jouer (saison 1 vierge, sans PJ).",
-      "version": "1.4.0",
+      "description": "Monde complet Terres de Sang : 12 domaines, 66 provinces, 124 holdings, carte stratégique (positions + adjacences + image + 110 points de lore), lignées, armées, diplomatie, les portraits des 33 personnages, une image pour chacun des 123 lieux et les 7 quêtes TdS (Chute de Xalthar, Couronne Vacante…). Template prêt à jouer (saison 1 vierge, sans PJ).",
+      "version": "1.5.0",
       "author": "John Seraiocco",
       "tags": [
         "terres-de-sang",
@@ -40,20 +40,20 @@
         "campagne"
       ],
       "type": "world",
-      "size": "4.9 MB",
+      "size": "10.5 MB",
       "entryCount": {
         "domains": 12,
         "provinces": 66,
         "holdings": 124,
-        "worldEntries": 159,
-        "pins": 111,
+        "worldEntries": 158,
+        "pins": 110,
         "bloodlines": 11,
         "armies": 101,
         "quests": 7,
         "portraits": 33
       },
       "path": "worlds/tyria-tds/tyria-tds-template.zip",
-      "sha256": "3da6e9f7a6d6e4f914aae2de8f5005d7d70e24a77de078f95d8c7e0db18d5ec0"
+      "sha256": "e4589612b2b5836b08968d9b1bdeb49ac46491aa81d1862d39a4f03ac11c35ca"
     }
   ]
 }
